@@ -1,5 +1,6 @@
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
+from webdriver_manager.chrome import ChromeDriverManager
 
 from pages.filters_page import FiltersPage
 from pages.main_page import MainPage
@@ -9,12 +10,12 @@ from pages.checkout_page import Checkout
 
 def test_iphone():
     options = webdriver.ChromeOptions()
-    driver_path = Service('/Users/a123/Documents/Python projects/SeleniumP/chromedriver')
     options.add_experimental_option("detach", False)
     options.add_argument("--guest")
     options.add_argument("--window-size=1920,1080")
     # options.add_argument("--headless")
-    driver = webdriver.Chrome(service=driver_path, options=options)
+    service = Service(ChromeDriverManager().install())
+    driver = webdriver.Chrome(service=service, options=options)
 
     print('Start test 1')
 
