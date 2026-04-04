@@ -22,6 +22,11 @@
 5. Заполнение данных на странице оформления заказа (Checkout).
 6. Вывод финальной стоимости и названия в консоль.
 
+### 1. Клонирование репозитория
+```bash
+git clone https://github.com/belowaqa/Stepikiphoriya.git
+cd Stepikiphoriya
+
 ## Как запустить проект локально
 
 python -m venv .venv
